@@ -1,0 +1,2 @@
+timestamp,temperature,humidity,wind_speed,precipitation,cloud_cover,uv_index,feels_like,wind_chill,heat_index,recommended_warmth,actual_comfort,correct_warmth,adjustment_needed
+2026-04-02T08:19:20.740738,4.2,79,8.3,0.0,6,0.95,1.9,2.1,4.2,7,perfect,7,0
